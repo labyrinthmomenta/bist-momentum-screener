@@ -12801,3 +12801,58 @@
 01:28:23  INFO        Pozitif mom  : 74
 01:28:23  INFO        Negatif FIP  : 524 (kaliteli)
 01:28:23  INFO      ==================================================
+05:56:15  INFO      Excel son veri: 2026-12-08
+05:56:15  INFO      214 gün çekilecek: 2026-02-16 → 2026-12-10
+05:56:15  INFO      Batch 1/12 (50 hisse)...
+05:56:20  INFO      Batch 2/12 (50 hisse)...
+05:56:24  INFO      Batch 3/12 (50 hisse)...
+05:56:28  INFO      Batch 4/12 (50 hisse)...
+05:56:29  ERROR     HTTP Error 404: {"quoteSummary":{"result":null,"error":{"code":"Not Found","description":"Quote not found for symbol: DMLKT.IS"}}}
+05:56:29  ERROR     $DMLKT.IS: possibly delisted; no timezone found
+05:56:30  ERROR     
+1 Failed download:
+05:56:30  ERROR     ['DMLKT.IS']: possibly delisted; no timezone found
+05:56:33  INFO      Batch 5/12 (50 hisse)...
+05:56:37  INFO      Batch 6/12 (50 hisse)...
+05:56:42  INFO      Batch 7/12 (50 hisse)...
+05:56:46  INFO      Batch 8/12 (50 hisse)...
+05:56:47  ERROR     HTTP Error 404: {"quoteSummary":{"result":null,"error":{"code":"Not Found","description":"Quote not found for symbol: MARKA.IS"}}}
+05:56:48  ERROR     $MARKA.IS: possibly delisted; no timezone found
+05:56:48  ERROR     
+1 Failed download:
+05:56:48  ERROR     ['MARKA.IS']: possibly delisted; no timezone found
+05:56:51  INFO      Batch 9/12 (50 hisse)...
+05:56:55  INFO      Batch 10/12 (50 hisse)...
+05:56:59  INFO      Batch 11/12 (50 hisse)...
+05:57:00  ERROR     $SNKRN.IS: possibly delisted; no timezone found
+05:57:00  ERROR     
+1 Failed download:
+05:57:00  ERROR     ['SNKRN.IS']: possibly delisted; no timezone found
+05:57:03  INFO      Batch 12/12 (44 hisse)...
+05:57:04  ERROR     $YGYO.IS: possibly delisted; no timezone found
+05:57:04  ERROR     
+1 Failed download:
+05:57:04  ERROR     ['YGYO.IS']: possibly delisted; no timezone found
+05:57:05  INFO      Veri gelen gün: 3
+05:57:05  INFO      Sanity check: Tüm değerler normal aralıkta ✅
+05:57:05  INFO      Backup: Claude_Momentum_Screener_BIST_Labyrinth_backup_20261210_055705.xlsx
+05:57:10  INFO      Yazılan hücre  : 592
+05:57:15  INFO      Excel güncellendi — veri yeniden yükleniyor...
+05:57:16  INFO      ──────────────────────────────────────────────────
+05:57:16  INFO        Beklenen son işlem günü : 2026-12-09
+05:57:16  INFO        Veri coverage           : 4/594 = %0.7
+05:57:16  INFO        Circuit breaker eşiği   : %95
+05:57:16  INFO        Durum                   : ❌ VERİ EKSİK — strateji GÜNCELLENMEYECEK
+05:57:16  INFO      ──────────────────────────────────────────────────
+05:57:16  INFO      Excel okunuyor...
+05:57:18  INFO      594 hisse hesaplandı.
+05:57:18  INFO      stocks.json: 945 KB
+05:57:18  INFO      detail/ klasörü: 594 dosya
+05:57:18  INFO      Site → docs/index.html
+05:57:18  INFO      Strateji korundu — Cuma değil (bugün: Thursday)
+05:57:18  INFO      ==================================================
+05:57:18  INFO        Son veri     : 2026-12-09
+05:57:18  INFO        Toplam hisse : 594
+05:57:18  INFO        Pozitif mom  : 74
+05:57:18  INFO        Negatif FIP  : 524 (kaliteli)
+05:57:18  INFO      ==================================================

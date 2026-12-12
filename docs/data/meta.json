@@ -1,1 +1,10 @@
-{"last_updated": "2026-12-11", "total": 594, "viop": 48, "pos_mom": 74, "neg_mom": 520, "neg_fip": 524, "pos_fip": 70, "generated_at": "2026-12-11T07:48:43.068078Z", "circuit_breaker": {"triggered": true, "coverage": 0.5892, "filled": 350, "total": 594, "date": "2026-12-11"}}
+{
+  "last_updated": "2026-12-11",
+  "total": 594,
+  "viop": 48,
+  "pos_mom": 74,
+  "neg_mom": 520,
+  "neg_fip": 524,
+  "pos_fip": 70,
+  "generated_at": "2026-12-12T07:51:30.138044Z"
+}

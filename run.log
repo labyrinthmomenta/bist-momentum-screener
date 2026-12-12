@@ -12917,3 +12917,64 @@
 07:48:43  INFO        Pozitif mom  : 74
 07:48:43  INFO        Negatif FIP  : 524 (kaliteli)
 07:48:43  INFO      ==================================================
+07:50:16  INFO      Excel son veri: 2026-12-11
+07:50:16  INFO      215 gün çekilecek: 2026-02-16 → 2026-12-11
+07:50:16  INFO      Batch 1/12 (50 hisse)...
+07:50:19  ERROR     
+1 Failed download:
+07:50:19  ERROR     ['AGHOL.IS']: OperationalError('database is locked')
+07:50:22  INFO      Batch 2/12 (50 hisse)...
+07:50:27  INFO      Batch 3/12 (50 hisse)...
+07:50:32  INFO      Batch 4/12 (50 hisse)...
+07:50:34  ERROR     HTTP Error 404: {"quoteSummary":{"result":null,"error":{"code":"Not Found","description":"Quote not found for symbol: DMLKT.IS"}}}
+07:50:34  ERROR     $DMLKT.IS: possibly delisted; no timezone found
+07:50:34  ERROR     
+1 Failed download:
+07:50:34  ERROR     ['DMLKT.IS']: possibly delisted; no timezone found
+07:50:38  INFO      Batch 5/12 (50 hisse)...
+07:50:43  INFO      Batch 6/12 (50 hisse)...
+07:50:48  INFO      Batch 7/12 (50 hisse)...
+07:50:53  INFO      Batch 8/12 (50 hisse)...
+07:50:55  ERROR     HTTP Error 404: {"quoteSummary":{"result":null,"error":{"code":"Not Found","description":"Quote not found for symbol: MARKA.IS"}}}
+07:50:55  ERROR     $MARKA.IS: possibly delisted; no timezone found
+07:50:55  ERROR     
+1 Failed download:
+07:50:55  ERROR     ['MARKA.IS']: possibly delisted; no timezone found
+07:50:58  INFO      Batch 9/12 (50 hisse)...
+07:51:03  INFO      Batch 10/12 (50 hisse)...
+07:51:08  INFO      Batch 11/12 (50 hisse)...
+07:51:10  ERROR     $SNKRN.IS: possibly delisted; no timezone found
+07:51:10  ERROR     
+1 Failed download:
+07:51:10  ERROR     ['SNKRN.IS']: possibly delisted; no timezone found
+07:51:13  INFO      Batch 12/12 (44 hisse)...
+07:51:15  ERROR     $YGYO.IS: possibly delisted; no timezone found
+07:51:15  ERROR     
+1 Failed download:
+07:51:15  ERROR     ['YGYO.IS']: possibly delisted; no timezone found
+07:51:15  INFO      Veri gelen gün: 206
+07:51:15  WARNING     🚫 Quarantine: KRTEK 2026-07-27 ret=-71.7% — HARD_CAP
+07:51:15  WARNING     🚫 Quarantine: CVKMD 2026-08-03 ret=-61.9% — HARD_CAP
+07:51:15  WARNING   Sanity check: 2 şüpheli kayıt (2 quarantine)
+07:51:15  WARNING   Sanity check: 2 şüpheli kayıt tespit edildi.
+07:51:15  INFO      Backup: Claude_Momentum_Screener_BIST_Labyrinth_backup_20261212_075115.xlsx
+07:51:22  INFO      Yazılan hücre  : 71787
+07:51:27  INFO      Excel güncellendi — veri yeniden yükleniyor...
+07:51:28  INFO      ──────────────────────────────────────────────────
+07:51:28  INFO        Beklenen son işlem günü : 2026-12-11
+07:51:28  INFO        Veri coverage           : 350/594 = %58.9
+07:51:28  INFO        Circuit breaker eşiği   : %95
+07:51:28  INFO        Durum                   : ❌ VERİ EKSİK — strateji GÜNCELLENMEYECEK
+07:51:28  INFO      ──────────────────────────────────────────────────
+07:51:28  INFO      Excel okunuyor...
+07:51:29  INFO      594 hisse hesaplandı.
+07:51:30  INFO      stocks.json: 945 KB
+07:51:30  INFO      detail/ klasörü: 594 dosya
+07:51:30  INFO      Site → docs/index.html
+07:51:30  INFO      Strateji korundu — Cuma değil (bugün: Saturday)
+07:51:30  INFO      ==================================================
+07:51:30  INFO        Son veri     : 2026-12-11
+07:51:30  INFO        Toplam hisse : 594
+07:51:30  INFO        Pozitif mom  : 74
+07:51:30  INFO        Negatif FIP  : 524 (kaliteli)
+07:51:30  INFO      ==================================================

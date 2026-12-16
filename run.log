@@ -13094,3 +13094,64 @@
 12:13:16  INFO        Pozitif mom  : 74
 12:13:16  INFO        Negatif FIP  : 524 (kaliteli)
 12:13:16  INFO      ==================================================
+07:28:12  INFO      Excel son veri: 2026-12-15
+07:28:13  INFO      218 gün çekilecek: 2026-02-16 → 2026-12-16
+07:28:13  INFO      Batch 1/12 (50 hisse)...
+07:28:13  INFO      Failed to create TzCache, reason: Error creating TzCache folder: '/home/runner/.cache/py-yfinance' reason: [Errno 17] File exists: '/home/runner/.cache/py-yfinance'. TzCache will not be used. Tip: You can direct cache to use a different location with 'set_tz_cache_location(mylocation)'
+07:28:18  INFO      Batch 2/12 (50 hisse)...
+07:28:24  INFO      Batch 3/12 (50 hisse)...
+07:28:29  INFO      Batch 4/12 (50 hisse)...
+07:28:32  ERROR     HTTP Error 404: {"quoteSummary":{"result":null,"error":{"code":"Not Found","description":"Quote not found for symbol: DMLKT.IS"}}}
+07:28:32  ERROR     $DMLKT.IS: possibly delisted; no timezone found
+07:28:32  ERROR     
+1 Failed download:
+07:28:32  ERROR     ['DMLKT.IS']: possibly delisted; no timezone found
+07:28:35  INFO      Batch 5/12 (50 hisse)...
+07:28:40  INFO      Batch 6/12 (50 hisse)...
+07:28:45  INFO      Batch 7/12 (50 hisse)...
+07:28:51  INFO      Batch 8/12 (50 hisse)...
+07:28:51  ERROR     HTTP Error 404: {"quoteSummary":{"result":null,"error":{"code":"Not Found","description":"Quote not found for symbol: MARKA.IS"}}}
+07:28:52  ERROR     $MARKA.IS: possibly delisted; no timezone found
+07:28:54  ERROR     
+1 Failed download:
+07:28:54  ERROR     ['MARKA.IS']: possibly delisted; no timezone found
+07:28:57  INFO      Batch 9/12 (50 hisse)...
+07:29:02  INFO      Batch 10/12 (50 hisse)...
+07:29:07  INFO      Batch 11/12 (50 hisse)...
+07:29:08  ERROR     $SNKRN.IS: possibly delisted; no timezone found
+07:29:10  ERROR     
+1 Failed download:
+07:29:10  ERROR     ['SNKRN.IS']: possibly delisted; no timezone found
+07:29:13  INFO      Batch 12/12 (44 hisse)...
+07:29:13  ERROR     $YGYO.IS: possibly delisted; no timezone found
+07:29:15  ERROR     
+1 Failed download:
+07:29:15  ERROR     ['YGYO.IS']: possibly delisted; no timezone found
+07:29:15  INFO      Veri gelen gün: 1
+07:29:15  WARNING     ⚠️  Şüpheli:    BIGEN 2026-12-16 ret=21.0% — corporate action olabilir
+07:29:15  WARNING     ⚠️  Şüpheli:    DOHOL 2026-12-16 ret=20.9% — corporate action olabilir
+07:29:15  WARNING     🚫 Quarantine: DUNYH 2026-12-16 ret=-88.5% — HARD_CAP
+07:29:15  WARNING     ⚠️  Şüpheli:    RALYH 2026-12-16 ret=20.7% — corporate action olabilir
+07:29:15  WARNING   Sanity check: 4 şüpheli kayıt (1 quarantine)
+07:29:15  WARNING   Sanity check: 4 şüpheli kayıt tespit edildi.
+07:29:15  INFO      Backup: Claude_Momentum_Screener_BIST_Labyrinth_backup_20261216_072915.xlsx
+07:29:23  INFO      Yazılan hücre  : 448
+07:29:29  INFO      Excel güncellendi — veri yeniden yükleniyor...
+07:29:30  INFO      ──────────────────────────────────────────────────
+07:29:30  INFO        Beklenen son işlem günü : 2026-12-16
+07:29:30  INFO        Veri coverage           : 448/594 = %75.4
+07:29:30  INFO        Circuit breaker eşiği   : %95
+07:29:30  INFO        Durum                   : ❌ VERİ EKSİK — strateji GÜNCELLENMEYECEK
+07:29:30  INFO      ──────────────────────────────────────────────────
+07:29:30  INFO      Excel okunuyor...
+07:29:32  INFO      594 hisse hesaplandı.
+07:29:33  INFO      stocks.json: 945 KB
+07:29:33  INFO      detail/ klasörü: 594 dosya
+07:29:33  INFO      Site → docs/index.html
+07:29:33  INFO      Strateji korundu — Cuma değil (bugün: Wednesday)
+07:29:33  INFO      ==================================================
+07:29:33  INFO        Son veri     : 2026-12-16
+07:29:33  INFO        Toplam hisse : 594
+07:29:33  INFO        Pozitif mom  : 74
+07:29:33  INFO        Negatif FIP  : 524 (kaliteli)
+07:29:33  INFO      ==================================================

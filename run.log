@@ -13846,3 +13846,57 @@
 21:56:35  INFO        Pozitif mom  : 74
 21:56:35  INFO        Negatif FIP  : 524 (kaliteli)
 21:56:35  INFO      ==================================================
+21:39:57  INFO      Excel son veri: 2026-12-29
+21:39:57  INFO      228 gün çekilecek: 2026-02-16 → 2026-12-30
+21:39:57  INFO      Batch 1/12 (50 hisse)...
+21:39:57  INFO      Failed to create TzCache, reason: Error creating TzCache folder: '/home/runner/.cache/py-yfinance' reason: [Errno 17] File exists: '/home/runner/.cache/py-yfinance'. TzCache will not be used. Tip: You can direct cache to use a different location with 'set_tz_cache_location(mylocation)'
+21:40:02  INFO      Batch 2/12 (50 hisse)...
+21:40:06  INFO      Batch 3/12 (50 hisse)...
+21:40:11  INFO      Batch 4/12 (50 hisse)...
+21:40:11  ERROR     $DMLKT.IS: possibly delisted; no timezone found
+21:40:12  ERROR     
+1 Failed download:
+21:40:12  ERROR     ['DMLKT.IS']: possibly delisted; no timezone found
+21:40:15  INFO      Batch 5/12 (50 hisse)...
+21:40:19  INFO      Batch 6/12 (50 hisse)...
+21:40:23  INFO      Batch 7/12 (50 hisse)...
+21:40:28  INFO      Batch 8/12 (50 hisse)...
+21:40:29  ERROR     $MARKA.IS: possibly delisted; no timezone found
+21:40:29  ERROR     
+1 Failed download:
+21:40:29  ERROR     ['MARKA.IS']: possibly delisted; no timezone found
+21:40:32  INFO      Batch 9/12 (50 hisse)...
+21:40:36  INFO      Batch 10/12 (50 hisse)...
+21:40:41  INFO      Batch 11/12 (50 hisse)...
+21:40:42  ERROR     $SNKRN.IS: possibly delisted; no timezone found
+21:40:42  ERROR     
+1 Failed download:
+21:40:42  ERROR     ['SNKRN.IS']: possibly delisted; no timezone found
+21:40:45  INFO      Batch 12/12 (44 hisse)...
+21:40:46  ERROR     $YGYO.IS: possibly delisted; no timezone found
+21:40:46  ERROR     
+1 Failed download:
+21:40:46  ERROR     ['YGYO.IS']: possibly delisted; no timezone found
+21:40:46  INFO      Veri gelen gün: 2
+21:40:46  INFO      Sanity check: Tüm değerler normal aralıkta ✅
+21:40:46  INFO      Backup: Claude_Momentum_Screener_BIST_Labyrinth_backup_20261230_214046.xlsx
+21:40:54  INFO      Yazılan hücre  : 590
+21:41:00  INFO      Excel güncellendi — veri yeniden yükleniyor...
+21:41:01  INFO      ──────────────────────────────────────────────────
+21:41:01  INFO        Beklenen son işlem günü : 2026-12-30
+21:41:01  INFO        Veri coverage           : 3/594 = %0.5
+21:41:01  INFO        Circuit breaker eşiği   : %95
+21:41:01  INFO        Durum                   : ❌ VERİ EKSİK — strateji GÜNCELLENMEYECEK
+21:41:01  INFO      ──────────────────────────────────────────────────
+21:41:01  INFO      Excel okunuyor...
+21:41:02  INFO      594 hisse hesaplandı.
+21:41:03  INFO      stocks.json: 947 KB
+21:41:03  INFO      detail/ klasörü: 594 dosya
+21:41:03  INFO      Site → docs/index.html
+21:41:03  INFO      Strateji korundu — Cuma değil (bugün: Wednesday)
+21:41:03  INFO      ==================================================
+21:41:03  INFO        Son veri     : 2026-12-30
+21:41:03  INFO        Toplam hisse : 594
+21:41:03  INFO        Pozitif mom  : 74
+21:41:03  INFO        Negatif FIP  : 524 (kaliteli)
+21:41:03  INFO      ==================================================

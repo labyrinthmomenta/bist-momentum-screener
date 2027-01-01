@@ -14006,3 +14006,55 @@
 21:50:36  INFO        Pozitif mom  : 74
 21:50:36  INFO        Negatif FIP  : 524 (kaliteli)
 21:50:36  INFO      ==================================================
+23:56:35  INFO      Excel son veri: 2026-12-31
+23:56:35  INFO      230 gün çekilecek: 2026-02-16 → 2027-01-01
+23:56:35  INFO      Batch 1/12 (50 hisse)...
+23:56:37  ERROR     
+1 Failed download:
+23:56:37  ERROR     ['ANHYT.IS']: OperationalError('database is locked')
+23:56:40  INFO      Batch 2/12 (50 hisse)...
+23:56:44  INFO      Batch 3/12 (50 hisse)...
+23:56:48  INFO      Batch 4/12 (50 hisse)...
+23:56:49  ERROR     $DMLKT.IS: possibly delisted; no timezone found
+23:56:50  ERROR     
+1 Failed download:
+23:56:50  ERROR     ['DMLKT.IS']: possibly delisted; no timezone found
+23:56:53  INFO      Batch 5/12 (50 hisse)...
+23:56:57  INFO      Batch 6/12 (50 hisse)...
+23:57:01  INFO      Batch 7/12 (50 hisse)...
+23:57:06  INFO      Batch 8/12 (50 hisse)...
+23:57:06  ERROR     $MARKA.IS: possibly delisted; no timezone found
+23:57:07  ERROR     
+1 Failed download:
+23:57:07  ERROR     ['MARKA.IS']: possibly delisted; no timezone found
+23:57:10  INFO      Batch 9/12 (50 hisse)...
+23:57:14  INFO      Batch 10/12 (50 hisse)...
+23:57:19  INFO      Batch 11/12 (50 hisse)...
+23:57:19  ERROR     $SNKRN.IS: possibly delisted; no timezone found
+23:57:20  ERROR     
+1 Failed download:
+23:57:20  ERROR     ['SNKRN.IS']: possibly delisted; no timezone found
+23:57:23  INFO      Batch 12/12 (44 hisse)...
+23:57:23  ERROR     $YGYO.IS: possibly delisted; no timezone found
+23:57:24  ERROR     
+1 Failed download:
+23:57:24  ERROR     ['YGYO.IS']: possibly delisted; no timezone found
+23:57:24  INFO      Veri gelen gün: 0
+23:57:24  INFO      ──────────────────────────────────────────────────
+23:57:24  INFO        Beklenen son işlem günü : 2026-12-31
+23:57:24  INFO        Veri coverage           : 590/594 = %99.3
+23:57:24  INFO        Circuit breaker eşiği   : %95
+23:57:24  INFO        Durum                   : ✅ OK
+23:57:24  INFO      ──────────────────────────────────────────────────
+23:57:24  INFO      Excel okunuyor...
+23:57:26  INFO      594 hisse hesaplandı.
+23:57:26  INFO      stocks.json: 947 KB
+23:57:26  INFO      detail/ klasörü: 594 dosya
+23:57:26  INFO      Site → docs/index.html
+23:57:26  INFO      ✅ Strateji listesi güncellendi (2027-01-01)
+23:57:26  INFO      ==================================================
+23:57:26  INFO        Son veri     : 2026-12-31
+23:57:26  INFO        Toplam hisse : 594
+23:57:26  INFO        Pozitif mom  : 74
+23:57:26  INFO        Negatif FIP  : 524 (kaliteli)
+23:57:26  INFO      ==================================================
